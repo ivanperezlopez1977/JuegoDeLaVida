@@ -109,6 +109,30 @@ Todo el programa está en [`juego_de_la_vida.c`](juego_de_la_vida.c), comentado 
 2. Declara el dibujo como array de cadenas dentro de `inicializar_patron()` y añade su `case`.
 3. Añade el nombre en `analizar_patron()` y en `mostrar_ayuda()`.
 
+## Referencias bibliográficas
+
+### El Juego de la Vida
+
+1. Gardner, M. (1970). «Mathematical Games: The fantastic combinations of John Conway's new solitaire game "life"». *Scientific American*, 223(4), 120–123. Es el artículo que dio a conocer el juego.
+2. Gardner, M. (1971). «Mathematical Games: On cellular automata, self-reproduction, the Garden of Eden and the game "life"». *Scientific American*, 224(2), 112–117.
+3. Gardner, M. (1983). *Wheels, Life, and Other Mathematical Amusements*. W. H. Freeman. Recopila y amplía sus columnas sobre el juego.
+4. Berlekamp, E. R., Conway, J. H. y Guy, R. K. (1982). *Winning Ways for your Mathematical Plays*, vol. 2, cap. 25: «What Is Life?». Academic Press. (2.ª ed., A K Peters, 2001–2004).
+5. Poundstone, W. (1985). *The Recursive Universe: Cosmic Complexity and the Limits of Scientific Knowledge*. William Morrow.
+6. Rendell, P. (2002). «Turing Universality of the Game of Life». En A. Adamatzky (ed.), *Collision-Based Computing* (pp. 513–539). Springer.
+7. Johnston, N. y Greene, D. (2022). *Conway's Game of Life: Mathematics and Construction*. Disponible en <https://conwaylife.com/book/>.
+8. Wikipedia. «Juego de la vida». <https://es.wikipedia.org/wiki/Juego_de_la_vida>
+
+### Patrones incluidos
+
+| Patrón        | Origen                                                                                     | Referencia |
+|---------------|--------------------------------------------------------------------------------------------|------------|
+| Planeador     | Descubierto por Richard K. Guy en 1969–1970, en el grupo de Conway en Cambridge             | Gardner (1970); LifeWiki: <https://conwaylife.com/wiki/Glider> |
+| Cañón de Gosper | Descubierto por Bill Gosper (MIT) en noviembre de 1970; fue el primer patrón de crecimiento infinito conocido | Gardner (1971); LifeWiki: <https://conwaylife.com/wiki/Gosper_glider_gun> |
+| Púlsar        | Descubierto por John Conway en 1970                                                        | Gardner (1970); LifeWiki: <https://conwaylife.com/wiki/Pulsar> |
+| R-pentominó   | Estudiado por Conway desde 1969; se estabiliza en la generación 1103                       | Gardner (1970); LifeWiki: <https://conwaylife.com/wiki/R-pentomino> |
+
+La [LifeWiki](https://conwaylife.com/wiki/) es la referencia comunitaria más completa sobre patrones del Juego de la Vida.
+
 ## Licencia
 
 Distribuido bajo la licencia **GNU GPL v3**. Consulta el fichero [LICENSE](LICENSE).
